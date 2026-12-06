@@ -23,6 +23,7 @@
 
   <ItemGroup>
     <MauiIcon Include="Resources\AppIcon\appicon.png" Color="#236A4A" ForegroundScale="0.7" />
+    <MauiImage Include="Resources\Images\*" />
     <MauiSplashScreen Include="Resources\Splash\splash.png" Color="#236A4A" BaseSize="160,160" />
   </ItemGroup>
 
