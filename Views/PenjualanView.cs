@@ -56,6 +56,9 @@ public class PenjualanView : PanelDasar
                     M3.Teks($"{b.Kode} • {b.Kategori}", 12, false, M3.OnSurfaceVariant)
                 }
             };
+            var chipStok = M3.Pil($"Stok {b.Stok}", menipis ? M3.ErrorContainer : M3.SecondaryContainer,
+                menipis ? M3.Error : M3.OnSecondaryContainer, 11);
+            chipStok.HorizontalOptions = LayoutOptions.End;
             var kanan = new VerticalStackLayout
             {
                 Spacing = 4,
@@ -63,11 +66,9 @@ public class PenjualanView : PanelDasar
                 Children =
                 {
                     M3.Teks(Fmt.Rupiah(b.HargaJual), 15, true, M3.Primary, TextAlignment.End),
-                    M3.Pil($"Stok {b.Stok}", menipis ? M3.ErrorContainer : M3.SecondaryContainer,
-                        menipis ? M3.Error : M3.OnSecondaryContainer, 11)
+                    chipStok
                 }
             };
-            kanan.Children[1].HorizontalOptions = LayoutOptions.End;
 
             var kartu = KartuBaris(BarisDuaKolom(kiri, kanan), menipis ? M3.ErrorContainer : M3.Putih);
             kartu.GestureRecognizers.Add(new TapGestureRecognizer
