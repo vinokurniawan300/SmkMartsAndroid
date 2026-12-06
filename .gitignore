@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+apk-output/
+apk-final/
+.vs/
+.idea/
+.vscode/
+*.user
+*.log
