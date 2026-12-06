@@ -18,8 +18,6 @@
     <SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
 
     <AndroidPackageFormat>apk</AndroidPackageFormat>
-    <PublishTrimmed>false</PublishTrimmed>
-    <RunAOTCompilation>false</RunAOTCompilation>
     <AndroidUseAapt2>true</AndroidUseAapt2>
   </PropertyGroup>
 
